@@ -8,10 +8,10 @@
   /* ---------- 1. La web de muestra con el nombre del negocio ---------- */
   var KINDS = {
     restaurante: { img: 'photo-f103370020-500.jpg', alt: ['Foto de ejemplo: un plato de comida latina', 'Sample photo: a plate of Latin food'],
-      line: ['Comida latina en Tampa', 'Latin food in Tampa'], art: ['un restaurante', 'a restaurant'],
+      line: ['Comida latina', 'Latin food'], art: ['un restaurante', 'a restaurant'],
       list: [['Ropa vieja', 'Ropa vieja', '$14'], ['Empanadas (3)', 'Empanadas (3)', '$7'], ['Menú con QR para mesas', 'QR menu for tables', 'ok']] },
     taller: { img: 'photo-f186889546-500.jpg', alt: ['Foto de ejemplo: un taller mecánico', 'Sample photo: an auto repair shop'],
-      line: ['Mecánica de confianza en Tampa', 'Honest auto repair in Tampa'], art: ['un taller mecánico', 'an auto repair shop'],
+      line: ['Mecánica de confianza', 'Honest auto repair'], art: ['un taller mecánico', 'an auto repair shop'],
       list: [['Cambio de aceite', 'Oil change', ['desde $39', 'from $39']], ['Frenos', 'Brakes', ['desde $120', 'from $120']], ['Presupuesto con foto', 'Quote from a photo', 'ok']] },
     tapiceria: { img: 'photo-f201959948-500.jpg', alt: ['Foto de ejemplo: un sillón tapizado en cuero', 'Sample photo: a leather armchair'],
       line: ['Tapicería de muebles y autos', 'Furniture and car upholstery'], art: ['una tapicería', 'an upholstery shop'],
