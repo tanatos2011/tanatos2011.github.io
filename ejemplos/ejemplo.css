@@ -1,0 +1,110 @@
+/* Webs de ejemplo de Tánatos Webs: negocios inventados para enseñar el estilo. */
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --font: "Archivo", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --r: 14px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; font-family: var(--font); font-size: 17px; line-height: 1.5;
+  background: var(--bg); color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+.demo-bar {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 4px 16px; background: #111; color: #fff; font-size: 13px; line-height: 1.3;
+}
+.demo-bar b { color: #ffd84d; letter-spacing: .06em; text-transform: uppercase; font-weight: 800; }
+.demo-bar a { color: #fff; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; display: inline-flex; align-items: center; justify-content: flex-end; min-height: 44px; min-width: 44px; }
+
+.wrap { width: min(100% - 40px, 1080px); margin-inline: auto; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; }
+.logo { font-weight: 800; font-size: 19px; letter-spacing: -.01em; font-stretch: 88%; display: flex; align-items: center; gap: 10px; }
+.logo i { width: 26px; height: 26px; border-radius: 8px; background: var(--accent); display: inline-block; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 50px; padding: 0 20px; border-radius: 12px; border: 0;
+  font: 700 16px/1 var(--font); cursor: pointer; text-decoration: none;
+  transition: transform 160ms var(--ease-out), background-color 200ms ease;
+}
+.btn:active { transform: scale(.97); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn-main { background: var(--accent); color: var(--accent-ink); }
+.btn-alt { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px currentColor; }
+.btn-sm { min-height: 44px; padding: 0 14px; font-size: 15px; }
+
+.hero { position: relative; }
+.hero-photo { position: relative; border-radius: var(--r); overflow: hidden; aspect-ratio: 4 / 4.2; background: #222; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,.78) 100%); }
+.hero-text { position: absolute; left: 18px; right: 18px; bottom: 18px; z-index: 1; color: #fff; }
+.hero h1 {
+  margin: 0; font-size: clamp(34px, 10vw, 64px); line-height: .95; font-weight: 800; font-stretch: 75%;
+  text-transform: uppercase; letter-spacing: -.005em; text-wrap: balance;
+}
+.hero-text p { margin: 8px 0 0; font-size: 16px; color: rgba(255,255,255,.92); }
+.open { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; padding: 6px 12px; border-radius: 99px; background: rgba(0,0,0,.55); font-size: 14px; font-weight: 600; }
+.open::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #9aa0a6; }
+.open[data-state="open"]::before { background: #3ddc84; box-shadow: 0 0 0 4px rgba(61,220,132,.25); }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+
+section { padding: 34px 0 6px; }
+h2 { font-size: 28px; line-height: 1.05; margin: 0 0 14px; font-weight: 800; font-stretch: 80%; text-transform: uppercase; letter-spacing: -.005em; }
+.lead { margin: -6px 0 16px; color: var(--muted); }
+
+.menu { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.menu li { display: grid; grid-template-columns: 76px 1fr auto; gap: 12px; align-items: center; padding: 10px; border-radius: var(--r); background: var(--surface); }
+.menu img { width: 76px; height: 76px; object-fit: cover; border-radius: 10px; }
+.menu strong { display: block; font-size: 17px; line-height: 1.2; }
+.menu span { display: block; font-size: 14px; color: var(--muted); line-height: 1.35; }
+.menu .price { font-weight: 800; font-size: 18px; color: var(--ink); white-space: nowrap; }
+.menu li.noimg { grid-template-columns: 1fr auto; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+.chips li { padding: 8px 12px; border-radius: 99px; background: var(--surface); font-size: 14px; font-weight: 600; }
+
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.duo img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r); }
+
+.note-box { padding: 16px; border-radius: var(--r); background: var(--surface); }
+.note-box p { margin: 0; }
+.visit dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; }
+.visit dt { font-weight: 700; }
+.visit dd { margin: 0; color: var(--muted); }
+
+.foot { margin-top: 36px; padding: 22px 0 40px; font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); }
+.foot a { text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 44px; }
+
+.toast {
+  position: fixed; left: 50%; bottom: 20px; z-index: 30; width: min(92vw, 420px);
+  transform: translate(-50%, 0); padding: 14px 16px; border-radius: 12px;
+  background: #111; color: #fff; font-size: 15px; box-shadow: 0 12px 30px -8px rgba(0,0,0,.45);
+  opacity: 0; pointer-events: none; transition: opacity 200ms ease, transform 250ms var(--ease-out);
+}
+.toast[data-show] { opacity: 1; transform: translate(-50%, -6px); }
+
+/* En el escritorio, una columna centrada: son webs pensadas para el móvil. */
+@media (min-width: 860px) {
+  .wrap { width: min(100% - 40px, 780px); }
+  .hero-photo { aspect-ratio: 16 / 9; }
+  .duo img { aspect-ratio: 4 / 3; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .btn-main:hover { filter: brightness(1.06); }
+  .btn-alt:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0ms !important; animation: none !important; }
+}
+.single img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--r); }
+.split > div + div { margin-top: 30px; }
+@media (min-width: 860px) { .split > div + div { margin-top: 0; } }
