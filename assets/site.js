@@ -41,11 +41,11 @@
   function waText(name) {
     var art = touched ? KINDS[kind].art[L] : '';
     if (en) {
-      if (name) return 'Hi Jaime, I\'d like my free sample. My business is called "' + name + '"' + (art ? ' and it\'s ' + art : '') + '.';
-      return art ? 'Hi Jaime, I\'d like a free website sample for ' + art + '.' : 'Hi Jaime, I\'d like my free website sample.';
+      if (name) return 'Hi, I\'d like my free sample. My business is called "' + name + '"' + (art ? ' and it\'s ' + art : '') + '.';
+      return art ? 'Hi, I\'d like a free website sample for ' + art + '.' : 'Hi, I\'d like my free website sample.';
     }
-    if (name) return 'Hola Jaime, quiero mi muestra gratis. Mi negocio se llama «' + name + '»' + (art ? ' y es ' + art : '') + '.';
-    return art ? 'Hola Jaime, quiero mi muestra gratis de una web para ' + art + '.' : 'Hola Jaime, quiero mi muestra gratis de una web.';
+    if (name) return 'Hola, quiero mi muestra gratis. Mi negocio se llama «' + name + '»' + (art ? ' y es ' + art : '') + '.';
+    return art ? 'Hola, quiero mi muestra gratis de una web para ' + art + '.' : 'Hola, quiero mi muestra gratis de una web.';
   }
   function updateWa() {
     var name = input ? clean(input.value) : '';
